@@ -46,7 +46,6 @@ Gerenciamento de dependências
 ## Quais erros iniciantes costumam cometer?
 
 Foram identificados erros comuns:
-
 Não configurar corretamente o PATH
 Confundir tipos de dados
 Utilizar input() sem conversão
