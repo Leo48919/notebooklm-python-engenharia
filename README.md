@@ -62,8 +62,6 @@ Engenharia elétrica
 Sistemas de controle
 Engenharia de dados
 IoT
-
-
 ---
 
 # Passo 6 – Cicatrizes (Troubleshooting)
